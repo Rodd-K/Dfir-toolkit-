@@ -1,0 +1,8 @@
+2026-10-13 08:15:01 SUCCESS login for user alice from 192.168.1.10
+2026-10-13 08:15:32 FAILED login for user admin from 192.168.1.50
+2026-10-13 08:15:40 FAILED login for user admin from 192.168.1.50
+2026-10-13 08:15:48 FAILED login for user admin from 192.168.1.50
+2026-10-13 08:16:02 SUCCESS login for user bob from 192.168.1.11
+2026-10-13 08:16:10 FAILED login for user root from 192.168.1.50
+2026-10-13 08:16:20 FAILED login for user carol from 192.168.1.77
+2026-10-13 08:17:00 SUCCESS login for user carol from 192.168.1.77
